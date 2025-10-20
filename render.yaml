@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: totvs-form
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    autoDeploy: true
+    envVars:
+      - key: AUTH_URL
+      - key: CLIENTS_URL
+      - key: CLIENT_ID
+      - key: CLIENT_SECRET
+      - key: TENANT
+      - key: COMPANY_CODE
+      - key: OAUTH_GRANT_TYPE
+        value: client_credentials
+      - key: OAUTH_SCOPE
+        value: ""
+      - key: OAUTH_USE_BASIC
+        value: "false"
